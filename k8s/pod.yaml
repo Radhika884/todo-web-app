@@ -1,20 +1,14 @@
 apiVersion: v1
-
 kind: Pod
-
 metadata:
-
   name: todo-pod
-
 spec:
-
   containers:
-
   - name: todo-app
-
-    image: trainwithshubham/django-todo:latest
-
+    image: kittuu22/django-todo:latest
     ports:
+    - containerPort: 8000
+
 
     - containerPort: 8000
 
